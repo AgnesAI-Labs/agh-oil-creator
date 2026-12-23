@@ -1,0 +1,8 @@
+{
+  "managedBy": "agh-plugin-factory",
+  "phase": "initializing",
+  "packageName": "agh-oil-creator",
+  "canonicalId": "npm:dsh-oil-creator@0.2.1",
+  "sourceDigest": "sha256:d70f490dd3a24271f07b9066bf7145b810e1821d35c5cbdf6639d445d4434779",
+  "candidateDigest": "sha256:591687cb618613d6b0d93bdc0d26c2715452177eac2eb80a57614a575cb6b2cc"
+}
