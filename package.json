@@ -1,0 +1,50 @@
+{
+  "name": "agh-oil-creator",
+  "version": "0.2.1",
+  "description": "AI-assisted local creator workbench for AGH: list and create dated content episodes, keep script rules, wait for exports, run subtitle and cover workflows, review covers visually, organize the library and track publish marks — all on local files.",
+  "type": "module",
+  "main": "./index.mjs",
+  "exports": "./index.mjs",
+  "license": "MIT",
+  "keywords": [
+    "agh",
+    "agh-plugin",
+    "creator",
+    "content-workflow",
+    "video",
+    "subtitles",
+    "covers"
+  ],
+  "engines": {
+    "agh": ">=0.1.0 <0.2.0",
+    "node": ">=22"
+  },
+  "agnes": {
+    "plugins": [
+      {
+        "export": "main",
+        "apiRange": "^5.0.0",
+        "inject": [
+          "tools",
+          "skills"
+        ],
+        "metadata": {
+          "displayName": "内容工作台",
+          "summary": "在本机内容目录里管一集内容：列目录、建文件夹、存脚本规则、等成片落盘、出字幕与烧录、生成并审查封面、整理目录、记录发布标记。",
+          "description": "把上游创作者工作台的模型侧能力搬到 AGH：19 个工具围绕 ~/Movies/视频项目（或自定义目录）的一集一个文件夹工作，磁盘文件是正文真源，overlay 只保存工程绑定、阶段和发布标记。oil_creator_guide 给带能力状态的完整工作流，oil_list_content 列阶段，oil_create_content 按日期建文件夹，oil_script_rules 存人设，oil_creator_setup 预览并保存目录与启用平台，oil_update_content 绑工程与发布标记，oil_organize_library 默认只预览改名，oil_wait_export 等成片稳定落盘，oil_generate_subtitles / oil_burn_subtitles / oil_generate_cover 调用本机 oil-subtitle、oil-cover 工作流，oil_prepare_visual_review 把封面图交回模型审查，oil_save_visual_review 存结论，oil_sync_publish 说明数据回收所需条件。上游的 Desktop 工作台界面、设置卡、宿主 RPC 服务、后台 job 与附件面依赖宿主客户端能力，社区插件无法表达；缺少字幕/封面工作流或凭据时每个工具返回可读的安装与修复步骤。",
+          "locales": {
+            "zh-CN": {
+              "displayName": "内容工作台",
+              "summary": "在本机内容目录里管一集内容：列目录、建文件夹、存脚本规则、等成片落盘、出字幕与烧录、生成并审查封面、整理目录、记录发布标记。",
+              "description": "把上游创作者工作台的模型侧能力搬到 AGH：19 个工具围绕一集一个文件夹工作，磁盘文件是正文真源，overlay 只保存工程绑定、阶段和发布标记。上游 Desktop 工作台界面、设置卡、宿主 RPC 服务、后台 job 与附件面依赖宿主客户端能力。"
+            }
+          }
+        }
+      }
+    ],
+    "provides": [
+      "tool",
+      "skills"
+    ]
+  }
+}
